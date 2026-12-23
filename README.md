@@ -146,3 +146,10 @@ curl -X POST http://localhost:3001/api/students \
 - Phone/address are free-text with basic format checks only.
 
 A screenshot of the running UI is included as `screenshot.png`.
+
+## Live demo
+
+https://gemini-student-management.nivedhbhat15.workers.dev
+
+Deployed on Cloudflare Workers + D1 (see `deploy/README.md`); the local
+Express + SQLite version above is the canonical run.
